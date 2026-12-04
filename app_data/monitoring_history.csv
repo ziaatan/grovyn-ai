@@ -1,0 +1,7 @@
+timestamp,site_id,plant_id,image_filename,predicted_class,confidence,record_type
+2026-12-04T01:24:53+07:00,SITE-001,MGR-001,83.jpg,Healthy_Leaves,0.999698,application_test
+2026-12-04T01:27:20+07:00,SITE-002,MGR-002,9.jpg,Insect_Hole_Leaves,0.986082,application_test
+2026-12-04T01:28:07+07:00,SITE-003,MGR-003,6.jpg,Yellow_Leaves,0.999076,application_test
+2026-12-04T13:34:24+07:00,SITE-DEMO-ALERT,MGR-DEMO-001,89.jpg,Healthy_Leaves,0.999692,simulation
+2026-12-04T13:35:29+07:00,SITE-DEMO-ALERT,MGR-DEMO-001,8.jpg,Yellow_Leaves,0.995768,simulation
+2026-12-04T14:22:36+07:00,SITE-UI-TEST,MGR-UI-TEST-001,92.jpg,Healthy_Leaves,0.999706,application_test
